@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
@@ -23,6 +23,7 @@
       <nav id="nav-bar">
         <ul class="nav-links">
           <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#automacoes">Automações</a></li>
           <li><a href="#habilidades">Habilidades e Projetos</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
@@ -58,9 +59,9 @@
       <div class="container-sobre">
         <h2>Sobre Mim</h2>
         <p>
-          Sou estudante de Ciência da Computação, com experiência
-          prática em operações administrativas e logísticas, atuando também na
-          análise de dados, automação e melhoria de processos.
+          Sou estudante de Ciência da Computação, com experiência prática em
+          operações administrativas e logísticas, atuando também na análise de
+          dados, automação e melhoria de processos.
           <br /><br />Atualmente, na GE HealthCare, trabalho com processos de
           Compras e Logística, controle de estoque, acompanhamento de operações,
           gestão de transportadoras e organização de dados. Nesse contexto,
@@ -94,7 +95,145 @@
         <li>HTML<img src="./imgs/html-5.png" alt="HTML" /></li>
         <li>CSS<img src="./imgs/css-3.png" alt="CSS" /></li>
         <li>JavaScript<img src="./imgs/js.png" alt="JS" /></li>
+        <li>Python<img src="./imgs/python.png" alt="Python" /></li>
+        <li>VBA<img src="./imgs/VBA.png" alt="VBA" /></li>
+        <li>Power BI<img src="./imgs/powerbi.png" alt="Power BI" /></li>
+        <li>
+          Power Automate<img
+            src="./imgs/power-automate.png"
+            alt="Power Automate"
+          />
+        </li>
+        <li>Smartsheet<img src="./imgs/smartsheet.png" alt="Smartsheet" /></li>
+        <li>Excel<img src="./imgs/excel.png" alt="Excel" /></li>
       </ul>
+    </section>
+
+    <section id="automacoes">
+      <h2>Automações na GE HealthCare</h2>
+      <p class="automacoes-intro">
+        Soluções que desenvolvi na área de Compras e Logística para eliminar
+        tarefas manuais e padronizar decisões.
+      </p>
+      <div class="automacoes-container">
+        <article class="automacao">
+          <!-- Ícone/imagem da automação (opcional): <img src="./imgs/automacao-1.png" alt="Baixa automática de entregas" /> -->
+          <div class="automacao-icone"></div>
+          <h3>Baixa automática de entregas</h3>
+          <p>
+            Script em Python que confirma automaticamente as entregas de notas
+            fiscais. Ele cruza relatórios de diferentes transportadoras e
+            atualiza o status no Smartsheet via API. Os relatórios são baixados
+            sem intervenção manual, cada correspondência é validada antes de
+            gravar, os dados são relidos para confirmar a atualização e cada
+            execução gera um log.
+          </p>
+          <p class="automacao-resultado">
+            Uma tarefa manual e repetitiva passou a rodar sozinha várias vezes
+            ao dia.
+          </p>
+          <ul class="automacao-tech">
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/python.png" alt="Python" /> --></span
+              >Python
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/smartsheet.png" alt="Smartsheet API" /> --></span
+              >Smartsheet API
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/playwright.png" alt="Playwright" /> --></span
+              >Playwright
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/excel.png" alt="Excel" /> --></span
+              >Excel
+            </li>
+          </ul>
+        </article>
+
+        <article class="automacao">
+          <!-- Ícone/imagem da automação (opcional): <img src="./imgs/automacao-2.png" alt="Recomendação de transportadoras" /> -->
+          <div class="automacao-icone"></div>
+          <h3>Recomendação de transportadoras</h3>
+          <p>
+            Lógica que sugere a transportadora mais adequada para cada envio,
+            considerando destino, modalidade e faixa de peso, com critério de
+            menor custo e desempate pelo prazo de entrega. Um script em Python
+            mantém a base de tarifas atualizada e mostra todas as mudanças para
+            conferência antes de gravar.
+          </p>
+          <p class="automacao-resultado">
+            Escolha padronizada e rastreável, no lugar de uma decisão manual
+            caso a caso.
+          </p>
+          <ul class="automacao-tech">
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/python.png" alt="Python" /> --></span
+              >Python
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/smartsheet.png" alt="Smartsheet API" /> --></span
+              >Smartsheet API
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/smartsheet.png" alt="Fórmulas Smartsheet" /> --></span
+              >Fórmulas Smartsheet
+            </li>
+          </ul>
+        </article>
+
+        <article class="automacao">
+          <!-- Ícone/imagem da automação (opcional): <img src="./imgs/automacao-3.png" alt="Relatórios individuais automatizados" /> -->
+          <div class="automacao-icone"></div>
+          <h3>Relatórios individuais automatizados</h3>
+          <p>
+            Substituí um relatório consolidado por envios personalizados: cada
+            gestor regional recebe por e-mail, toda semana, um arquivo apenas
+            com os seus dados. A atualização roda de forma agendada com
+            VBA/VBScript, e a distribuição é feita pelo Power Automate a partir
+            de uma lista central de controle.
+          </p>
+          <p class="automacao-resultado">
+            Cada gestor regional recebe, toda semana, somente as informações da
+            sua região.
+          </p>
+          <ul class="automacao-tech">
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/vba.png" alt="VBA" /> --></span
+              >VBA
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/vba.png" alt="VBScript" /> --></span
+              >VBScript
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/power-automate.png" alt="Power Automate" /> --></span
+              >Power Automate
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/power-bi.png" alt="Power BI Dataflow" /> --></span
+              >Power BI Dataflow
+            </li>
+            <li>
+              <span class="tech-icone"
+                ><!-- <img src="./imgs/excel.png" alt="Excel" /> --></span
+              >Excel
+            </li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <section id="projetos">
@@ -233,8 +372,3 @@
     <script src="https://use.fontawesome.com/62e43a72a9.js"></script>
   </body>
 </html>
-
-
-
-
-
